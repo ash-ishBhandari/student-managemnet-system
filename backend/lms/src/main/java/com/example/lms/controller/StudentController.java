@@ -8,10 +8,10 @@ import org.springframework.web.bind.annotation.*;
 @CrossOrigin(origins = "http://localhost:5173")
 public class StudentController{
 
+    @GetMapping
     public Student getStudent() {
         return new Student(1, "Ashish", "Computer Science");
     }
 
 }
 
-    
